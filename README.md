@@ -1,4 +1,4 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:bb9af7&height=120&section=header)
+![Header](蓝雾中的巨型轮斗挖掘机.png)
 
 <h2 align="center">Hi, I'm Hypertension42 👋</h2>
 
