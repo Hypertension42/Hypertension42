@@ -12,6 +12,19 @@ This page is a snapshot of that journey: the languages and tools I use, projects
 ## Tools
 ![Tools](https://skillicons.dev/icons?i=git,github&theme=dark)
 
+## Skills
+
+### OS
+
+![OS](https://skillicons.dev/icons?i=apple,arch,debian,ubuntu,kali,linux,windows&theme=dark&perline=15)
+
+### Language & Frameworks
+![Language&Frameworks](https://skillicons.dev/icons?i=golang,python,java,kotlin,typescript,nodejs,spring,redis,kafka,django,sqlite,postgresql,nginx,solidjs,vite,nextjs&theme=dark&perline=15)
+
+### Tool
+
+![Tool](https://skillicons.dev/icons?i=vscode,docker,cloudflare,git,stackoverflow,gcp,vercel,azure,idea&theme=dark&perline=15)
+
 ## Projects
 [giant-switchyard](https://github.com/EpsilonHQ/giant-switchyard) — A resilient LLM gateway in Go.
 
